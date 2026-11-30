@@ -1,0 +1,10 @@
+Mewsy desktop
+
+Based on Mochy Music, an open-source music player made by realidkroo.
+Original source: https://github.com/realidkroo/mochy-music
+License: GPL-3.0; see LICENSE for the retained license text.
+
+Mewsy changes the desktop branding, interface, navigation, and playback controls.
+Mochy Music is itself a fork of ViviMusic, built on Metrolist. Their credits,
+and the credits for third-party providers and libraries, remain in README.md
+and their original source files. Mewsy does not claim authorship of that work.
